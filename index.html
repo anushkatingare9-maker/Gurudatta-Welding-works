@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gurudatta Welding Work's</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-logo">GURUDATTA <span>WELDING</span></div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- Header -->
+<header id="mainHeader">
+  <div class="logo">GURUDATTA <span>WELDING</span></div>
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#location">Location</a></li>
+    </ul>
+  </nav>
+  <button class="nav-cta" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">Get a Quote</button>
+</header>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-noise"></div>
+  <div class="hero-content reveal">
+    <div class="hero-label">Est. Since — Shivane, Maharashtra</div>
+    <h1>FORGED IN<br><span>FIRE &</span><br>PRECISION</h1>
+    <p class="hero-sub"><span id="typing-text"></span></p>
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">Get a Quote</button>
+      <a href="#services" class="btn-outline">Our Services</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-img-wrap">
+      <div class="hero-img-frame"></div>
+      <img src="hero.png" alt="Welding" class="hero-img"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="hero-img-placeholder" style="display:none;">🔧</div>
+      <div class="hero-stat">
+        <div class="num">5.0</div>
+        <div class="lbl">Client Rating</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- Stats -->
+<div class="stats-strip">
+  <div class="stat-item reveal">
+    <div class="stat-num">10+</div>
+    <div class="stat-label">Years of Experience</div>
+  </div>
+  <div class="stat-item reveal" style="transition-delay:0.1s">
+    <div class="stat-num">500+</div>
+    <div class="stat-label">Projects Completed</div>
+  </div>
+  <div class="stat-item reveal" style="transition-delay:0.2s">
+    <div class="stat-num">5.0</div>
+    <div class="stat-label">Star Rating</div>
+  </div>
+  <div class="stat-item reveal" style="transition-delay:0.3s">
+    <div class="stat-num">7</div>
+    <div class="stat-label">Days a Week Open</div>
+  </div>
+</div>
+
+<!-- Services -->
+<section id="services" class="services">
+  <div class="services-head reveal">
+    <div class="section-label">What We Do</div>
+    <div class="section-title">OUR <span>SERVICES</span></div>
+    <p class="services-sub">Precision-engineered welding and fabrication services delivered with expertise and care.</p>
+  </div>
+  <div class="service-grid">
+    <div class="service-card reveal">
+      <img src="service3.jpg" alt="Repair & Maintenance" class="s-img">
+      <div class="service-icon">⚙️</div>
+      <h3>Industrial Welding</h3>
+      <p>High-quality welding for all industrial projects. Built to last with precision and strength.</p>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.15s">
+      <img src="service2.jpg" alt="Repair & Maintenance" class="s-img">
+      <div class="service-icon">🔨</div>
+      <h3>Metal Fabrication</h3>
+      <p>Custom fabrication of metal structures and equipment tailored to your specifications.</p>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.3s">
+      <img src="service1.jpg" alt="Repair & Maintenance" class="s-img">
+      <div class="service-icon">🔧</div>
+      <h3>Repair & Maintenance</h3>
+      <p>Fast and reliable repair services for machines and metalworks. Minimal downtime.</p>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="about">
+  <div class="about-content reveal">
+    <div class="section-label">Who We Are</div>
+    <div class="section-title">BUILT ON <span>TRUST</span></div>
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;font-weight:300;margin-bottom:8px;">
+      Welcome to Gurudatta Welding Work's, located near Shivane Madhyamik Vidhyalaya, Shivane, Maharashtra. Managed by <strong style="color:var(--white)">Audumbar Tingare & Suraj Tingare</strong>, we have built a reputation for excellence, precision, and reliability.
+    </p>
+    <div class="about-list">
+      <div class="about-item">
+        <div class="about-icon">🏆</div>
+        <div><h4>Quality Craftsmanship</h4><p>Every project executed with precision and care.</p></div>
+      </div>
+      <div class="about-item">
+        <div class="about-icon">⭐</div>
+        <div><h4>Customer Satisfaction</h4><p>Rated 5.0 by our clients consistently.</p></div>
+      </div>
+      <div class="about-item">
+        <div class="about-icon">🔩</div>
+        <div><h4>Comprehensive Services</h4><p>From custom metal fabrication to standard welding.</p></div>
+      </div>
+      <div class="about-item">
+        <div class="about-icon">🕐</div>
+        <div><h4>Convenient Hours</h4><p>Mon–Sun, 9 AM – 7 PM, including holidays.</p></div>
+      </div>
+    </div>
+    <div class="about-address">
+      📍 Near Shivane Madhyamik Vidhyalaya, Shivane, Maharashtra 413307
+    </div>
+  </div>
+  <div class="about-visual reveal" style="transition-delay:0.2s">
+    <img src="shop.jpeg" style="opacity: 0.4;" class="about-img-main" alt="About"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+    <div class="about-img-main" style="display:none;">🔥</div>
+    <div class="about-badge">
+      <div class="big">5★</div>
+      <div class="sm">Rated</div>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section id="team" class="team">
+  <div class="reveal">
+    <div class="section-label" style="justify-content:center">Our People</div>
+    <div class="section-title">MEET THE <span>TEAM</span></div>
+    <p class="team-sub">Skilled professionals behind every weld, every structure.</p>
+  </div>
+  <div class="team-grid">
+    <div class="team-card reveal">
+      <div class="team-accent"></div>
+      <div class="team-img-wrap">
+        <img src="Audu.jpeg" alt="Audumbar Tingare"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="team-img-placeholder" style="display:none;">👷</div>
+        <div class="team-overlay"></div>
+      </div>
+      <div class="team-info"><h3>Audumbar Tingare</h3><p>Owner & Lead Welder</p></div>
+    </div>
+    <div class="team-card reveal" style="transition-delay:0.1s">
+      <div class="team-accent"></div>
+      <div class="team-img-wrap">
+        <img src="sonya.jpeg" alt="Suraj Tingare"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="team-img-placeholder" style="display:none;">👷</div>
+        <div class="team-overlay"></div>
+      </div>
+      <div class="team-info"><h3>Suraj Tingare</h3><p>Owner & Supervisor</p></div>
+    </div>
+    <div class="team-card reveal" style="transition-delay:0.2s">
+      <div class="team-accent"></div>
+      <div class="team-img-wrap">
+        <img src="monya.jpeg" alt="Ashikesh Shinde"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="team-img-placeholder" style="display:none;">👷</div>
+        <div class="team-overlay"></div>
+      </div>
+      <div class="team-info"><h3>Ashikesh Shinde</h3><p>Welding Specialist</p></div>
+    </div>
+    <div class="team-card reveal" style="transition-delay:0.3s">
+      <div class="team-accent"></div>
+      <div class="team-img-wrap">
+        <img src="monya2.jpeg" alt="Sahil Tingare"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="team-img-placeholder" style="display:none;">👷</div>
+        <div class="team-overlay"></div>
+      </div>
+      <div class="team-info"><h3>Sahil Tingare</h3><p>Fabrication Expert</p></div>
+    </div>
+    <div class="team-card reveal" style="transition-delay:0.4s">
+      <div class="team-accent"></div>
+      <div class="team-img-wrap">
+        <img src="Tanaji.jpeg" alt="Tanaji Shinde"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="team-img-placeholder" style="display:none;">👷</div>
+        <div class="team-overlay"></div>
+      </div>
+      <div class="team-info"><h3>Tanaji Shinde</h3><p>Maintenance & Repair</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+  <div class="contact-info reveal">
+    <div class="section-label">Reach Out</div>
+    <div class="section-title">GET IN <span>TOUCH</span></div>
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;font-weight:300;">
+      Ready to start your project? Contact us today for a free consultation and quote.
+    </p>
+    <div class="contact-detail">
+      <div class="contact-icon">📞</div>
+      <div><h4>Phone</h4><p>9561939366<br>7499519152</p></div>
+    </div>
+    <div class="contact-detail">
+      <div class="contact-icon">⏰</div>
+      <div><h4>Working Hours</h4><p>Monday – Sunday<br>9:00 AM – 7:00 PM</p></div>
+    </div>
+    <div class="contact-detail">
+      <div class="contact-icon">📍</div>
+      <div><h4>Location</h4><p>Near Shivane Madhyamik Vidhyalaya,<br>Shivane, Maharashtra 413307</p></div>
+    </div>
+  </div>
+  <div class="contact-form-wrap reveal" style="transition-delay:0.2s">
+    <h3>SEND A MESSAGE</h3>
+    <form id="contactForm">
+      <div class="form-group">
+        <input type="text" id="name" placeholder="Your Name" required>
+      </div>
+      <div class="form-group">
+        <input type="email" id="email" placeholder="Email Address" required>
+      </div>
+      <div class="form-group">
+        <input type="text" id="phone" placeholder="Phone Number" required>
+      </div>
+      <div class="form-group">
+        <textarea id="message" placeholder="Describe your project or inquiry..." required></textarea>
+      </div>
+      <button type="submit" class="btn-submit">Send Message</button>
+    </form>
+    <p id="formMessage"></p>
+  </div>
+</section>
+
+<!-- Location -->
+<section id="location" class="location">
+  <div class="reveal">
+    <div class="section-label">Find Us</div>
+    <div class="section-title">OUR <span>LOCATION</span></div>
+    <p style="color:var(--muted);font-size:15px;">Gurudatta Welding Work's — Shivane, Maharashtra</p>
+  </div>
+  <div class="map-wrap reveal">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.123456789!2d75.1438324!3d17.5186569!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc4030071ac7dc7%3A0xce614efa7e045ca7!2sGurudatta%20Welding%20Work's!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+      width="100%" height="420" style="border:0;display:block;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-logo">GURUDATTA <span>WELDING</span></div>
+  <p>© 2026 Gurudatta Welding Work's. All rights reserved.</p>
+  <p style="color:var(--muted);font-size:12px;">Shivane, Maharashtra</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
